@@ -273,4 +273,4 @@ dependencies:
       - pyqtwebengine==5.12.1
       - pytraj==2.0.6
       - sander==16.0
-prefix: /home/sun/miniconda3/envs/Amber
+#prefix: /home/sun/miniconda3/envs/Amber
