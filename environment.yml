@@ -5,6 +5,7 @@ dependencies:
   - python=3.11
   - ambertools
   - openmm
+  - openmm-setup
   - pdbfixer
   - parmed
   - openbabel
@@ -15,5 +16,6 @@ dependencies:
   - matplotlib-base
   - py3dmol
   - jupyterlab
+  - jupyter-server-proxy
   - ipykernel
   - pip
